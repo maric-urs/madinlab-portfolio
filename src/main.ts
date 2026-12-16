@@ -124,8 +124,10 @@ function initIntroTypewriter() {
 }
 
 const backgroundVideoResume = new Set<() => void>()
+let backgroundVideosArmed = false
 
 function resumeBackgroundVideos() {
+  backgroundVideosArmed = true
   backgroundVideoResume.forEach((attemptPlay) => attemptPlay())
 }
 
@@ -137,11 +139,16 @@ function initAutoplayVideo(video: HTMLVideoElement) {
   video.setAttribute('playsinline', '')
   video.setAttribute('webkit-playsinline', '')
   video.setAttribute('x5-playsinline', '')
+  video.preload = 'none'
+
+  let inView = false
+  let sourceAttached = false
 
   const attemptPlay = () => {
-    if (video.error) return
+    if (!backgroundVideosArmed || !inView || video.error) return
     video.muted = true
-    if (video.readyState < HTMLMediaElement.HAVE_METADATA) {
+    if (!sourceAttached) {
+      sourceAttached = true
       video.load()
     }
     const playPromise = video.play()
@@ -152,30 +159,28 @@ function initAutoplayVideo(video: HTMLVideoElement) {
 
   backgroundVideoResume.add(attemptPlay)
 
-  attemptPlay()
-  video.addEventListener('loadedmetadata', attemptPlay, { once: true })
-  if (video.readyState < HTMLMediaElement.HAVE_CURRENT_DATA) {
-    video.addEventListener('loadeddata', attemptPlay, { once: true })
-    video.addEventListener('canplay', attemptPlay, { once: true })
-  }
+  video.addEventListener('loadedmetadata', attemptPlay)
+  video.addEventListener('canplay', attemptPlay)
 
   document.addEventListener('visibilitychange', () => {
-    if (!document.hidden && video.paused) attemptPlay()
+    if (!document.hidden && inView && video.paused) attemptPlay()
   })
   window.addEventListener('pageshow', () => {
-    if (video.paused) attemptPlay()
+    if (inView && video.paused) attemptPlay()
   })
-
-  window.setTimeout(attemptPlay, 400)
-  window.setTimeout(attemptPlay, 1500)
 
   const observer = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
-        if (entry.isIntersecting && video.paused) attemptPlay()
+        inView = entry.isIntersecting
+        if (entry.isIntersecting) {
+          attemptPlay()
+        } else {
+          video.pause()
+        }
       })
     },
-    { threshold: 0.01, rootMargin: '20% 0px' },
+    { threshold: 0.08, rootMargin: '80px 0px' },
   )
   observer.observe(video)
 }
@@ -192,7 +197,6 @@ function wireBackgroundVideos() {
 
 wireBackgroundVideos()
 initIntroTypewriter()
-window.setTimeout(resumeBackgroundVideos, 200)
 
 const offres = document.querySelector('#offres')
 const offresBits = offres?.querySelectorAll('.rate, .band__lead, .band__trust')

@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /*.mp4$
+Disallow: /hero-bg.mp4
+Disallow: /contact-bg.mp4
 
 Sitemap: https://www.madinlabagency.com/sitemap.xml
