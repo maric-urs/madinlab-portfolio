@@ -251,6 +251,18 @@ a { color: inherit; }
   object-fit: cover;
   object-position: center;
   pointer-events: none;
+  opacity: 0;
+  transform: scale(1.07);
+  filter: blur(10px);
+  transition:
+    opacity 1.35s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 2.1s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 1.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.hero__aurora.is-media-visible .hero__video {
+  opacity: 1;
+  transform: scale(1);
+  filter: blur(0);
 }
 .hero__aurora::before {
   content: '';

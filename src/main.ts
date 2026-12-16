@@ -185,10 +185,27 @@ function initAutoplayVideo(video: HTMLVideoElement) {
   observer.observe(video)
 }
 
+function wireHeroMediaReveal(video: HTMLVideoElement) {
+  const shell = video.closest<HTMLElement>('.hero__aurora')
+  if (!shell) return
+
+  const reveal = () => {
+    shell.classList.add('is-media-visible')
+  }
+
+  video.addEventListener('playing', reveal, { once: true })
+  if (!video.paused && video.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA) {
+    reveal()
+  }
+}
+
 function wireBackgroundVideos() {
   if (reducedMotion) return
   document.querySelectorAll<HTMLVideoElement>('.hero__video, .contact__video').forEach((video) => {
     initAutoplayVideo(video)
+    if (video.classList.contains('hero__video')) {
+      wireHeroMediaReveal(video)
+    }
   })
   const unlock = () => resumeBackgroundVideos()
   document.addEventListener('touchstart', unlock, { once: true, passive: true })
