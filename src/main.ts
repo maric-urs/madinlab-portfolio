@@ -68,7 +68,8 @@ function initIntroTypewriter() {
   const intro = document.querySelector<HTMLElement>('.intro')
   if (!intro) return
 
-  if (sessionStorage.getItem(INTRO_SEEN_KEY) === '1') {
+  if (sessionStorage.getItem(INTRO_SEEN_KEY) === '1' || window.location.hash) {
+    sessionStorage.setItem(INTRO_SEEN_KEY, '1')
     intro.remove()
     resumeBackgroundVideos()
     return
