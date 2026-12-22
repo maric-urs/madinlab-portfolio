@@ -22,6 +22,10 @@ export const messages: Record<Lang, Record<string, string>> = {
       'Des tarifs transparents.<br /><em>Vos projets concrétisés sans mauvaise surprise.</em>',
     'offres.lead':
       '<strong>4 formules clés en main</strong> adaptées à vos besoins. Estimation claire tout de suite, devis détaillé sur mesure sous 48 h après un rapide échange.',
+    'offres.clientEdit.title': 'Compléter son site en ligne',
+    'offres.clientEdit.desc':
+      'Le client se connecte, remplace les textes à renseigner page par page et enregistre — sans code ni back-office compliqué.',
+    'offres.clientEdit.link': 'Voir comment le client procède',
     'rate.vitrine.title': 'Vitrine',
     'rate.vitrine.pitch': 'Votre présence pro sur le web, clé en main.',
     'rate.vitrine.l1': 'Idéal pour présenter votre activité avec élégance et capter vos premiers clients.',
@@ -66,11 +70,6 @@ export const messages: Record<Lang, Record<string, string>> = {
     'work.p4.desc':
       'Démarchage auprès des professionnels : trouver les contacts, préparer le message, suivre les réponses. Ajustable selon les besoins.',
     'work.p4.link': 'Voir le projet',
-    'work.p5.cat': '05 Site vitrine',
-    'work.p5.title': 'Compléter son site en ligne',
-    'work.p5.desc':
-      'Le client se connecte, remplace les textes à renseigner page par page et enregistre — sans code ni back-office compliqué.',
-    'work.p5.link': 'En savoir plus',
     'orizon.meta.title': 'Orizon · madinlab-agency',
     'orizon.meta.description':
       'Intranet from scratch avec annuaire, organigramme LDAP ou fichier RH, GED avancée, gestion de projet, validation et formations. Réalisation Madinlab aux Antilles.',
@@ -158,7 +157,7 @@ export const messages: Record<Lang, Record<string, string>> = {
     'templatesite.meta.title': 'Compléter son site vitrine en ligne · madinlab-agency',
     'templatesite.meta.description':
       'Comment le client renseigne son site vitrine Madinlab : connexion sécurisée, textes modifiés sur la page, enregistrement automatique et relecture comme un visiteur.',
-    'templatesite.nav.back': '← Réalisations',
+    'templatesite.nav.back': '← Offres',
     'templatesite.tag': '[ Site vitrine ]',
     'templatesite.h1': 'Compléter son site vitrine en ligne',
     'templatesite.lead':
@@ -422,11 +421,6 @@ export const messages: Record<Lang, Record<string, string>> = {
     'work.p4.desc':
       'Outreach to professionals: find contacts, prepare the message, follow replies. Adjustable to your needs.',
     'work.p4.link': 'View project',
-    'work.p5.cat': '05 Showcase site',
-    'work.p5.title': 'Complete your site online',
-    'work.p5.desc':
-      'Clients sign in, replace placeholder copy page by page, and save — no code or complex admin panel.',
-    'work.p5.link': 'Learn more',
     'orizon.meta.title': 'Orizon · madinlab-agency',
     'orizon.meta.description':
       'From scratch intranet with directory, LDAP or HR org chart, advanced DMS, project management, approvals and training. Built by Madinlab.',
@@ -514,7 +508,7 @@ export const messages: Record<Lang, Record<string, string>> = {
     'templatesite.meta.title': 'Complete your showcase site online · madinlab-agency',
     'templatesite.meta.description':
       'How Madinlab clients fill in a showcase site: secure sign-in, copy edited on the page, auto-save, and review as a visitor.',
-    'templatesite.nav.back': '← Work',
+    'templatesite.nav.back': '← Plans',
     'templatesite.tag': '[ Showcase site ]',
     'templatesite.h1': 'Complete your showcase site online',
     'templatesite.lead':
@@ -774,11 +768,6 @@ export const messages: Record<Lang, Record<string, string>> = {
     'work.p4.desc':
       'Captación de profesionales: encontrar contactos, preparar el mensaje, seguir las respuestas. Ajustable según las necesidades.',
     'work.p4.link': 'Ver el proyecto',
-    'work.p5.cat': '05 Sitio vitrina',
-    'work.p5.title': 'Completar su sitio en línea',
-    'work.p5.desc':
-      'El cliente inicia sesión, sustituye los textos por completar página a página y guarda — sin código ni panel complicado.',
-    'work.p5.link': 'Más información',
     'orizon.meta.title': 'Orizon · madinlab-agency',
     'orizon.meta.description':
       'Intranet from scratch con directorio, organigrama LDAP o fichero RRHH, GED avanzada, gestión de proyectos, validación y formación. Realizado por Madinlab.',
@@ -866,7 +855,7 @@ export const messages: Record<Lang, Record<string, string>> = {
     'templatesite.meta.title': 'Completar su sitio vitrina en línea · madinlab-agency',
     'templatesite.meta.description':
       'Cómo el cliente completa su sitio vitrina Madinlab: acceso seguro, textos modificados en la página, guardado automático y lectura como visitante.',
-    'templatesite.nav.back': '← Proyectos',
+    'templatesite.nav.back': '← Ofertas',
     'templatesite.tag': '[ Sitio vitrina ]',
     'templatesite.h1': 'Completar su sitio vitrina en línea',
     'templatesite.lead':

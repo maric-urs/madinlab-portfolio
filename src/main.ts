@@ -216,7 +216,7 @@ wireBackgroundVideos()
 initIntroTypewriter()
 
 const offres = document.querySelector('#offres')
-const offresBits = offres?.querySelectorAll('.rate, .band__lead, .band__trust')
+const offresBits = offres?.querySelectorAll('.rate, .band__lead, .band__client-edit, .band__trust')
 
 if (offresBits?.length) {
   if (reducedMotion) {
