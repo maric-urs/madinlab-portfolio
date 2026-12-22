@@ -22,10 +22,10 @@ export const messages: Record<Lang, Record<string, string>> = {
       'Des tarifs transparents.<br /><em>Vos projets concrétisés sans mauvaise surprise.</em>',
     'offres.lead':
       '<strong>4 formules clés en main</strong> adaptées à vos besoins. Estimation claire tout de suite, devis détaillé sur mesure sous 48 h après un rapide échange.',
-    'offres.clientEdit.title': 'Compléter son site en ligne',
+    'offres.clientEdit.title': 'Compléter son site vitrine en ligne',
     'offres.clientEdit.desc':
-      'Le client se connecte, remplace les textes à renseigner page par page et enregistre — sans code ni back-office compliqué.',
-    'offres.clientEdit.link': 'Voir comment le client procède',
+      'Sur un site vitrine : le client se connecte, remplace les textes à renseigner page par page et enregistre — sans code ni back-office compliqué.',
+    'offres.clientEdit.link': 'Voir la démarche sur un site vitrine',
     'rate.vitrine.title': 'Vitrine',
     'rate.vitrine.pitch': 'Votre présence pro sur le web, clé en main.',
     'rate.vitrine.l1': 'Idéal pour présenter votre activité avec élégance et capter vos premiers clients.',
@@ -378,10 +378,10 @@ export const messages: Record<Lang, Record<string, string>> = {
     'offres.h2': 'Clear pricing.<br /><em>Your projects delivered without surprises.</em>',
     'offres.lead':
       '<strong>4 turnkey packages</strong> for your needs. Instant estimate, detailed quote within 48 h after a quick chat.',
-    'offres.clientEdit.title': 'Complete your site online',
+    'offres.clientEdit.title': 'Complete your showcase site online',
     'offres.clientEdit.desc':
-      'Clients sign in, replace placeholder copy page by page, and save — no code or complex admin panel.',
-    'offres.clientEdit.link': 'See how clients proceed',
+      'On a showcase site: clients sign in, replace placeholder copy page by page, and save — no code or complex admin panel.',
+    'offres.clientEdit.link': 'See the process on a showcase site',
     'rate.vitrine.title': 'Starter site',
     'rate.vitrine.pitch': 'Your professional web presence, ready to go.',
     'rate.vitrine.l1': 'Ideal to showcase your business and win your first clients.',
@@ -728,10 +728,10 @@ export const messages: Record<Lang, Record<string, string>> = {
     'offres.h2': 'Precios transparentes.<br /><em>Proyectos concretos sin sorpresas.</em>',
     'offres.lead':
       '<strong>4 fórmulas llave en mano</strong> adaptadas a sus necesidades. Estimación clara al instante, presupuesto detallado en 48 h tras un breve intercambio.',
-    'offres.clientEdit.title': 'Completar su sitio en línea',
+    'offres.clientEdit.title': 'Completar su sitio vitrina en línea',
     'offres.clientEdit.desc':
-      'El cliente inicia sesión, sustituye los textos por completar página a página y guarda — sin código ni panel complicado.',
-    'offres.clientEdit.link': 'Ver cómo procede el cliente',
+      'En un sitio vitrina: el cliente inicia sesión, sustituye los textos por completar página a página y guarda — sin código ni panel complicado.',
+    'offres.clientEdit.link': 'Ver la démarche en un sitio vitrina',
     'rate.vitrine.title': 'Vitrina',
     'rate.vitrine.pitch': 'Su presencia profesional en la web, lista para usar.',
     'rate.vitrine.l1': 'Ideal para presentar su actividad con elegancia y captar sus primeros clientes.',
