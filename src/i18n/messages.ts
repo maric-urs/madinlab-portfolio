@@ -22,10 +22,8 @@ export const messages: Record<Lang, Record<string, string>> = {
       'Des tarifs transparents.<br /><em>Vos projets concrétisés sans mauvaise surprise.</em>',
     'offres.lead':
       '<strong>4 formules clés en main</strong> adaptées à vos besoins. Estimation claire tout de suite, devis détaillé sur mesure sous 48 h après un rapide échange.',
-    'offres.clientEdit.title': 'Complétez votre site vitrine vous-même',
-    'offres.clientEdit.desc':
-      'Nous vous donnons la main pour éditer votre contenu avec un système simple et novateur. Le design et le site sont faits sur mesure pour vous — rien de générique.',
-    'offres.clientEdit.link': 'Découvrir comment ça marche',
+    'offres.clientEdit.line': 'Site vitrine sur mesure : vous éditez vos textes directement sur le site.',
+    'offres.clientEdit.link': 'Comment ça marche',
     'rate.vitrine.title': 'Vitrine',
     'rate.vitrine.pitch': 'Votre présence pro sur le web, clé en main.',
     'rate.vitrine.l1': 'Idéal pour présenter votre activité avec élégance et capter vos premiers clients.',
@@ -383,10 +381,8 @@ export const messages: Record<Lang, Record<string, string>> = {
     'offres.h2': 'Clear pricing.<br /><em>Your projects delivered without surprises.</em>',
     'offres.lead':
       '<strong>4 turnkey packages</strong> for your needs. Instant estimate, detailed quote within 48 h after a quick chat.',
-    'offres.clientEdit.title': 'Complete your showcase site yourself',
-    'offres.clientEdit.desc':
-      'We put you in control of editing your content with a simple, innovative system. Design and site are built custom for you—nothing generic.',
-    'offres.clientEdit.link': 'See how it works',
+    'offres.clientEdit.line': 'Custom showcase site: edit your copy right on the site.',
+    'offres.clientEdit.link': 'How it works',
     'rate.vitrine.title': 'Starter site',
     'rate.vitrine.pitch': 'Your professional web presence, ready to go.',
     'rate.vitrine.l1': 'Ideal to showcase your business and win your first clients.',
@@ -738,10 +734,8 @@ export const messages: Record<Lang, Record<string, string>> = {
     'offres.h2': 'Precios transparentes.<br /><em>Proyectos concretos sin sorpresas.</em>',
     'offres.lead':
       '<strong>4 fórmulas llave en mano</strong> adaptadas a sus necesidades. Estimación clara al instante, presupuesto detallado en 48 h tras un breve intercambio.',
-    'offres.clientEdit.title': 'Complete usted su sitio vitrina',
-    'offres.clientEdit.desc':
-      'Le damos el control para editar su contenido con un sistema sencillo e innovador. El diseño y el sitio se hacen a medida para usted: nada genérico.',
-    'offres.clientEdit.link': 'Descubrir cómo funciona',
+    'offres.clientEdit.line': 'Sitio vitrina a medida: edita sus textos directamente en el sitio.',
+    'offres.clientEdit.link': 'Cómo funciona',
     'rate.vitrine.title': 'Vitrina',
     'rate.vitrine.pitch': 'Su presencia profesional en la web, lista para usar.',
     'rate.vitrine.l1': 'Ideal para presentar su actividad con elegancia y captar sus primeros clientes.',
