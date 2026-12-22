@@ -731,7 +731,7 @@ export const messages: Record<Lang, Record<string, string>> = {
     'offres.clientEdit.title': 'Completar su sitio vitrina en línea',
     'offres.clientEdit.desc':
       'En un sitio vitrina: el cliente inicia sesión, sustituye los textos por completar página a página y guarda — sin código ni panel complicado.',
-    'offres.clientEdit.link': 'Ver la démarche en un sitio vitrina',
+    'offres.clientEdit.link': 'Ver el proceso en un sitio vitrina',
     'rate.vitrine.title': 'Vitrina',
     'rate.vitrine.pitch': 'Su presencia profesional en la web, lista para usar.',
     'rate.vitrine.l1': 'Ideal para presentar su actividad con elegancia y captar sus primeros clientes.',
