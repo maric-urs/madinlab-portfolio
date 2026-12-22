@@ -378,6 +378,10 @@ export const messages: Record<Lang, Record<string, string>> = {
     'offres.h2': 'Clear pricing.<br /><em>Your projects delivered without surprises.</em>',
     'offres.lead':
       '<strong>4 turnkey packages</strong> for your needs. Instant estimate, detailed quote within 48 h after a quick chat.',
+    'offres.clientEdit.title': 'Complete your site online',
+    'offres.clientEdit.desc':
+      'Clients sign in, replace placeholder copy page by page, and save — no code or complex admin panel.',
+    'offres.clientEdit.link': 'See how clients proceed',
     'rate.vitrine.title': 'Starter site',
     'rate.vitrine.pitch': 'Your professional web presence, ready to go.',
     'rate.vitrine.l1': 'Ideal to showcase your business and win your first clients.',
@@ -724,6 +728,10 @@ export const messages: Record<Lang, Record<string, string>> = {
     'offres.h2': 'Precios transparentes.<br /><em>Proyectos concretos sin sorpresas.</em>',
     'offres.lead':
       '<strong>4 fórmulas llave en mano</strong> adaptadas a sus necesidades. Estimación clara al instante, presupuesto detallado en 48 h tras un breve intercambio.',
+    'offres.clientEdit.title': 'Completar su sitio en línea',
+    'offres.clientEdit.desc':
+      'El cliente inicia sesión, sustituye los textos por completar página a página y guarda — sin código ni panel complicado.',
+    'offres.clientEdit.link': 'Ver cómo procede el cliente',
     'rate.vitrine.title': 'Vitrina',
     'rate.vitrine.pitch': 'Su presencia profesional en la web, lista para usar.',
     'rate.vitrine.l1': 'Ideal para presentar su actividad con elegancia y captar sus primeros clientes.',
