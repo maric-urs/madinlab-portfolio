@@ -75,11 +75,11 @@ export const messages: Record<Lang, Record<string, string>> = {
     'orizon.tag': '[ Projet ]',
     'orizon.h1': 'Orizon',
     'orizon.lead':
-      'Intranet d’entreprise développé from scratch : un seul portail pour communiquer, valider, former, notifier et gérer les documents — avec des droits modulaires par profil et des modules métier activables.',
+      'Intranet d’entreprise développé from scratch : un seul portail pour communiquer, valider, former, notifier et gérer les documents, avec des droits modulaires par profil et des modules métier activables.',
     'orizon.badge': 'Logiciel métier · déploiement on-premise',
     'orizon.context.title': 'Présentation',
     'orizon.context.body':
-      'Orizon regroupe bien plus qu’une vitrine interne : annuaire entreprise, organigramme généré depuis LDAP/AD ou un fichier RH, GED avancée, gestion de projet en équipe, circuits de validation, messagerie, notifications, formulaires et inscriptions formations — le tout avec habilitations modulaires.',
+      'Orizon regroupe bien plus qu’une vitrine interne : annuaire entreprise, organigramme généré depuis LDAP/AD ou un fichier RH, GED avancée, gestion de projet en équipe, circuits de validation, messagerie, notifications, formulaires et inscriptions formations, le tout avec habilitations modulaires.',
     'orizon.stack.title': 'Stack technique',
     'orizon.stack.nuxt': 'Nuxt 4 · Vue 3 · Pinia',
     'orizon.stack.ui': 'Tailwind · shadcn-nuxt',
@@ -105,7 +105,7 @@ export const messages: Record<Lang, Record<string, string>> = {
     'orizon.f13': 'Catalogue d’applications et administration (contenus, médias, personnalisation).',
     'orizon.f.more': '… et d’autres modules activables selon les besoins de l’organisation.',
     'orizon.gallery.title': 'Captures d’écran',
-    'orizon.gallery.alt': 'Interface Orizon — capture',
+    'orizon.gallery.alt': 'Capture d’écran Orizon',
     'orizon.cta': 'Un projet similaire ?',
     'orizon.cta.btn': 'Demander un devis',
     'scout.meta.title': 'Madinlab Scout · madinlab-agency',
@@ -128,14 +128,14 @@ export const messages: Record<Lang, Record<string, string>> = {
     'scout.features.title': 'Comment ça marche',
     'scout.features.lead': 'Six étapes, de la recherche à la proposition :',
     'scout.f1':
-      'Trouver — recherche automatique sur toute la Martinique (Google Maps et registre des entreprises), métier par métier.',
+      'Trouver : recherche automatique sur toute la Martinique (Google Maps et registre des entreprises), métier par métier.',
     'scout.f2':
-      'Trier — chaque fiche reçoit un score, une offre, et des critères de priorisation adaptés à votre activité (signaux en ligne, réservation Doctolib / Planity, etc.).',
-    'scout.f3': 'Écrire — un message personnalisé, prêt à partir, adapté à votre offre.',
-    'scout.f4': 'Contacter — WhatsApp seulement si le numéro est inscrit. Sinon, appel.',
+      'Trier : chaque fiche reçoit un score, une offre, et des critères de priorisation adaptés à votre activité (signaux en ligne, réservation Doctolib / Planity, etc.).',
+    'scout.f3': 'Écrire : un message personnalisé, prêt à partir, adapté à votre offre.',
+    'scout.f4': 'Contacter : WhatsApp seulement si le numéro est inscrit. Sinon, appel.',
     'scout.f5':
-      'Suivre — les conversations déjà ouvertes passent en contacté, une réponse passe la fiche en « a répondu ». Relance prévue à J+3.',
-    'scout.f6': 'Proposer — offre ou document commercial généré depuis la fiche, selon le modèle que vous définissez.',
+      'Suivre : les conversations déjà ouvertes passent en contacté, une réponse passe la fiche en « a répondu ». Relance prévue à J+3.',
+    'scout.f6': 'Proposer : offre ou document commercial généré depuis la fiche, selon le modèle que vous définissez.',
     'scout.gallery.title': 'L’outil en images',
     'scout.shot1.alt': 'File des prospects Madinlab Scout',
     'scout.shot1.cap':
@@ -171,16 +171,16 @@ export const messages: Record<Lang, Record<string, string>> = {
     'templatesite.stack.data': 'Hébergement et sauvegarde du contenu',
     'templatesite.features.title': 'Les étapes',
     'templatesite.features.lead': 'Du premier accès à la mise à jour des textes :',
-    'templatesite.f1': 'Se connecter — mot de passe d’édition, sans back-office séparé.',
-    'templatesite.f2': 'Parcourir le site — accueil, services, FAQ, contact : les zones affichées sont modifiables.',
-    'templatesite.f3': 'Rédiger sur place — clic sur le texte, mise en forme simple, sauvegarde automatique.',
-    'templatesite.f4': 'Vérifier — quitter l’édition, relire comme un visiteur, corriger si besoin.',
+    'templatesite.f1': 'Se connecter : mot de passe d’édition, sans back-office séparé.',
+    'templatesite.f2': 'Parcourir le site (accueil, services, FAQ, contact) : les zones affichées sont modifiables.',
+    'templatesite.f3': 'Rédiger sur place : clic sur le texte, mise en forme simple, sauvegarde automatique.',
+    'templatesite.f4': 'Vérifier : quitter l’édition, relire comme un visiteur, corriger si besoin.',
     'templatesite.surmesure.title': 'Sur mesure, pas un modèle figé',
     'templatesite.surmesure.body':
-      'Les images ci-dessous illustrent le système d’édition du contenu : connexion, modification des textes, enregistrement. Votre site vitrine — pages, design, identité — est conçu sur mesure pour votre activité. Rien n’est générique : seul ce mode d’édition du contenu est partagé.',
+      'Les images ci-dessous illustrent le système d’édition du contenu : connexion, modification des textes, enregistrement. Votre site vitrine (pages, design, identité) est conçu sur mesure pour votre activité. Rien n’est générique : seul ce mode d’édition du contenu est partagé.',
     'templatesite.gallery.title': 'En images',
     'templatesite.gallery.lead':
-      'Captures d’illustration du système d’édition — pas un aperçu du design de votre futur site.',
+      'Captures d’illustration du système d’édition, pas un aperçu du design de votre futur site.',
     'templatesite.shot1.alt': 'Barre d’édition sur le site',
     'templatesite.shot1.cap':
       'En mode édition : barre d’outils, enregistrement et historique pendant que vous rédigez.',
@@ -433,11 +433,11 @@ export const messages: Record<Lang, Record<string, string>> = {
     'orizon.tag': '[ Project ]',
     'orizon.h1': 'Orizon',
     'orizon.lead':
-      'Enterprise intranet built from scratch: one portal to communicate, approve, train, notify and manage documents—with modular permissions and plug-in business modules.',
+      'Enterprise intranet built from scratch: one portal to communicate, approve, train, notify and manage documents, with modular permissions and plug-in business modules.',
     'orizon.badge': 'Business software · on-premise',
     'orizon.context.title': 'Overview',
     'orizon.context.body':
-      'Orizon goes far beyond a simple internal homepage: company directory, org chart from LDAP/AD or HR file import, advanced DMS, team project management, approval workflows, messaging, notifications, forms and training sign-ups—with modular permissions.',
+      'Orizon goes far beyond a simple internal homepage: company directory, org chart from LDAP/AD or HR file import, advanced DMS, team project management, approval workflows, messaging, notifications, forms and training sign-ups, with modular permissions.',
     'orizon.stack.title': 'Tech stack',
     'orizon.stack.nuxt': 'Nuxt 4 · Vue 3 · Pinia',
     'orizon.stack.ui': 'Tailwind · shadcn-nuxt',
@@ -463,7 +463,7 @@ export const messages: Record<Lang, Record<string, string>> = {
     'orizon.f13': 'App catalog and admin (content, media, branding).',
     'orizon.f.more': '… plus additional modules enabled per organization.',
     'orizon.gallery.title': 'Screenshots',
-    'orizon.gallery.alt': 'Orizon interface — screenshot',
+    'orizon.gallery.alt': 'Orizon screenshot',
     'orizon.cta': 'Similar project?',
     'orizon.cta.btn': 'Get a quote',
     'scout.meta.title': 'Madinlab Scout · madinlab-agency',
@@ -486,14 +486,14 @@ export const messages: Record<Lang, Record<string, string>> = {
     'scout.features.title': 'How it works',
     'scout.features.lead': 'Six steps, from search to proposal:',
     'scout.f1':
-      'Find — automatic search across Martinique (Google Maps and the business register), trade by trade.',
+      'Find : automatic search across Martinique (Google Maps and the business register), trade by trade.',
     'scout.f2':
-      'Sort — each record gets a score, an offer, and prioritisation criteria suited to your activity (online signals, Doctolib / Planity booking, etc.).',
-    'scout.f3': 'Write — a personalised message, ready to send, adapted to your offer.',
-    'scout.f4': 'Contact — WhatsApp only if the number is registered. Otherwise, a call.',
+      'Sort : each record gets a score, an offer, and prioritisation criteria suited to your activity (online signals, Doctolib / Planity booking, etc.).',
+    'scout.f3': 'Write : a personalised message, ready to send, adapted to your offer.',
+    'scout.f4': 'Contact : WhatsApp only if the number is registered. Otherwise, a call.',
     'scout.f5':
-      'Follow up — open conversations move to contacted; a reply marks the record as answered. Follow-up planned on day 3.',
-    'scout.f6': 'Propose — commercial offer or document generated from the record, using your own template.',
+      'Follow up : open conversations move to contacted; a reply marks the record as answered. Follow-up planned on day 3.',
+    'scout.f6': 'Propose : commercial offer or document generated from the record, using your own template.',
     'scout.gallery.title': 'The tool in pictures',
     'scout.shot1.alt': 'Madinlab Scout prospect queue',
     'scout.shot1.cap':
@@ -517,7 +517,7 @@ export const messages: Record<Lang, Record<string, string>> = {
     'templatesite.tag': '[ Showcase site ]',
     'templatesite.h1': 'Complete your showcase site yourself',
     'templatesite.lead':
-      'We put you in control with a simple, innovative system: after go-live, you edit your copy and practical details right on the site—no code.',
+      'We put you in control with a simple, innovative system: after go-live, you edit your copy and practical details right on the site, no code.',
     'templatesite.badge': 'Showcase site · on-site editing · simple and innovative',
     'templatesite.context.title': 'How you proceed',
     'templatesite.context.body':
@@ -529,16 +529,16 @@ export const messages: Record<Lang, Record<string, string>> = {
     'templatesite.stack.data': 'Hosting and content backup',
     'templatesite.features.title': 'The steps',
     'templatesite.features.lead': 'From first sign-in to updated copy:',
-    'templatesite.f1': 'Sign in — editing password, no separate admin panel.',
-    'templatesite.f2': 'Browse the site — home, services, FAQ, contact: visible areas are editable.',
-    'templatesite.f3': 'Write in place — click text, simple formatting, automatic save.',
-    'templatesite.f4': 'Check — leave edit mode, read as a visitor, adjust if needed.',
+    'templatesite.f1': 'Sign in : editing password, no separate admin panel.',
+    'templatesite.f2': 'Browse the site : home, services, FAQ, contact: visible areas are editable.',
+    'templatesite.f3': 'Write in place : click text, simple formatting, automatic save.',
+    'templatesite.f4': 'Check : leave edit mode, read as a visitor, adjust if needed.',
     'templatesite.surmesure.title': 'Custom design, shared editing system',
     'templatesite.surmesure.body':
-      'The images below illustrate the content editing system: sign-in, copy changes, save. Your showcase site—pages, design, branding—is built custom for your business. Nothing is generic: only this way of editing content is shared.',
+      'The images below illustrate the content editing system: sign-in, copy changes, save. Your showcase site (pages, design, branding) is built custom for your business. Nothing is generic: only this way of editing content is shared.',
     'templatesite.gallery.title': 'In pictures',
     'templatesite.gallery.lead':
-      'Screenshots illustrate the editing system—not a preview of your future site’s design.',
+      'Screenshots illustrate the editing system, not a preview of your future site’s design.',
     'templatesite.shot1.alt': 'Editing toolbar on the site',
     'templatesite.shot1.cap':
       'Edit mode: toolbar, save and history while the client writes.',
@@ -558,7 +558,7 @@ export const messages: Record<Lang, Record<string, string>> = {
     'metier.1.desc': 'Showcase, seasonal pages, call button. Clear in seconds.',
     'metier.2.title': 'Store',
     'metier.2.desc':
-      'Online store built from scratch: custom catalog, Stripe checkout and checkout flow—no off-the-shelf platform.',
+      'Online store built from scratch: custom catalog, Stripe checkout and checkout flow, no off-the-shelf platform.',
     'metier.3.title': 'Mobile app',
     'metier.3.desc': 'iOS and Android for clients or teams. Store publishing included, from €2,399.',
     'metier.4.title': 'Business software',
@@ -631,7 +631,7 @@ export const messages: Record<Lang, Record<string, string>> = {
     'legal.s5.p4':
       'Recipients: Madinlab agency and, for form delivery only, FormSubmit (formsubmit.co, USA) forwarding to our inbox. The host (Vercel) may process technical logs (IP, timestamps) for security and uptime. Raleway fonts are loaded from Google Fonts; Google may receive your IP for that request.',
     'legal.s5.p5':
-      'Transfers outside the EU may occur for hosting, form delivery and fonts, under providers’ usual safeguards. You have rights of access, rectification, erasure, restriction, objection and portability where applicable — contact contact@madinlabagency.com. You may lodge a complaint with your supervisory authority.',
+      'Transfers outside the EU may occur for hosting, form delivery and fonts, under providers’ usual safeguards. You have rights of access, rectification, erasure, restriction, objection and portability where applicable. Contact contact@madinlabagency.com. You may lodge a complaint with your supervisory authority.',
     'legal.s6.title': 'Cookies and tracking',
     'legal.s6.body':
       'No advertising cookies or analytics (no Google Analytics). Your language choice (FR / EN / ESP) is stored in local browser storage for convenience. You can clear it in browser settings.',
@@ -791,7 +791,7 @@ export const messages: Record<Lang, Record<string, string>> = {
     'orizon.badge': 'Software profesional · on-premise',
     'orizon.context.title': 'Presentación',
     'orizon.context.body':
-      'Orizon va mucho más allá de una página interna: directorio, organigrama desde LDAP/AD o fichero RRHH, GED avanzada, gestión de proyectos en equipo, validación, mensajería, notificaciones, formularios e inscripciones — permisos modulares.',
+      'Orizon va mucho más allá de una página interna: directorio, organigrama desde LDAP/AD o fichero RRHH, GED avanzada, gestión de proyectos en equipo, validación, mensajería, notificaciones, formularios e inscripciones, con permisos modulares.',
     'orizon.stack.title': 'Stack técnico',
     'orizon.stack.nuxt': 'Nuxt 4 · Vue 3 · Pinia',
     'orizon.stack.ui': 'Tailwind · shadcn-nuxt',
@@ -817,7 +817,7 @@ export const messages: Record<Lang, Record<string, string>> = {
     'orizon.f13': 'Catálogo de apps y administración (contenidos, medios, personalización).',
     'orizon.f.more': '… y otros módulos activables según la organización.',
     'orizon.gallery.title': 'Capturas',
-    'orizon.gallery.alt': 'Interfaz Orizon — captura',
+    'orizon.gallery.alt': 'Captura de pantalla Orizon',
     'orizon.cta': '¿Proyecto similar?',
     'orizon.cta.btn': 'Pedir presupuesto',
     'scout.meta.title': 'Madinlab Scout · madinlab-agency',
@@ -840,14 +840,14 @@ export const messages: Record<Lang, Record<string, string>> = {
     'scout.features.title': 'Cómo funciona',
     'scout.features.lead': 'Seis pasos, de la búsqueda a la propuesta:',
     'scout.f1':
-      'Encontrar — búsqueda automática en toda Martinica (Google Maps y registro de empresas), oficio por oficio.',
+      'Encontrar : búsqueda automática en toda Martinica (Google Maps y registro de empresas), oficio por oficio.',
     'scout.f2':
-      'Ordenar — cada ficha recibe una puntuación, una oferta y criterios de priorización adaptados a su actividad (señales en línea, reserva Doctolib / Planity, etc.).',
-    'scout.f3': 'Escribir — un mensaje personalizado, listo para enviar, adaptado a su oferta.',
-    'scout.f4': 'Contactar — WhatsApp solo si el número está inscrito. Si no, llamada.',
+      'Ordenar : cada ficha recibe una puntuación, una oferta y criterios de priorización adaptados a su actividad (señales en línea, reserva Doctolib / Planity, etc.).',
+    'scout.f3': 'Escribir : un mensaje personalizado, listo para enviar, adaptado a su oferta.',
+    'scout.f4': 'Contactar : WhatsApp solo si el número está inscrito. Si no, llamada.',
     'scout.f5':
-      'Seguir — las conversaciones ya abiertas pasan a contactado; una respuesta marca la ficha como « ha respondido ». Relance prevista a J+3.',
-    'scout.f6': 'Proponer — oferta o documento comercial generado desde la ficha, según el modelo que usted defina.',
+      'Seguir : las conversaciones ya abiertas pasan a contactado; una respuesta marca la ficha como « ha respondido ». Relance prevista a J+3.',
+    'scout.f6': 'Proponer : oferta o documento comercial generado desde la ficha, según el modelo que usted defina.',
     'scout.gallery.title': 'La herramienta en imágenes',
     'scout.shot1.alt': 'Cola de prospectos Madinlab Scout',
     'scout.shot1.cap':
@@ -883,16 +883,16 @@ export const messages: Record<Lang, Record<string, string>> = {
     'templatesite.stack.data': 'Alojamiento y copia de seguridad del contenido',
     'templatesite.features.title': 'Los pasos',
     'templatesite.features.lead': 'Del primer acceso a la actualización de textos:',
-    'templatesite.f1': 'Iniciar sesión — contraseña de edición, sin panel aparte.',
-    'templatesite.f2': 'Recorrer el sitio — inicio, servicios, FAQ, contacto: las zonas visibles son editables.',
-    'templatesite.f3': 'Redactar en el sitio — clic en el texto, formato sencillo, guardado automático.',
-    'templatesite.f4': 'Comprobar — salir de la edición, leer como visitante, corregir si es necesario.',
+    'templatesite.f1': 'Iniciar sesión : contraseña de edición, sin panel aparte.',
+    'templatesite.f2': 'Recorrer el sitio : inicio, servicios, FAQ, contacto: las zonas visibles son editables.',
+    'templatesite.f3': 'Redactar en el sitio : clic en el texto, formato sencillo, guardado automático.',
+    'templatesite.f4': 'Comprobar : salir de la edición, leer como visitante, corregir si es necesario.',
     'templatesite.surmesure.title': 'A medida, no una plantilla fija',
     'templatesite.surmesure.body':
-      'Las imágenes siguientes ilustran el sistema de edición del contenido: acceso, cambios de texto, guardado. Su sitio vitrina — páginas, diseño, identidad — se diseña a medida para su actividad. Nada es genérico: solo se comparte esta forma de editar el contenido.',
+      'Las imágenes siguientes ilustran el sistema de edición del contenido: acceso, cambios de texto, guardado. Su sitio vitrina (páginas, diseño, identidad) se diseña a medida para su actividad. Nada es genérico: solo se comparte esta forma de editar el contenido.',
     'templatesite.gallery.title': 'En imágenes',
     'templatesite.gallery.lead':
-      'Capturas que ilustran el sistema de edición — no una vista previa del diseño de su futuro sitio.',
+      'Capturas que ilustran el sistema de edición, no una vista previa del diseño de su futuro sitio.',
     'templatesite.shot1.alt': 'Barra de edición en el sitio',
     'templatesite.shot1.cap':
       'En modo edición: barra de herramientas, guardado e historial mientras el cliente redacta.',

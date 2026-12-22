@@ -534,11 +534,11 @@ function initDevisWizard() {
       '',
       'Informations du contact :',
       `Nom : ${data.name}`,
-      `Société : ${data.company || '—'}`,
+      `Société : ${data.company || 'Non renseigné'}`,
       `Email : ${data.email}`,
       `Téléphone : ${data.phone}`,
       '',
-      `Message : ${data.message || '—'}`,
+      `Message : ${data.message || 'Non renseigné'}`,
     ].join('\n')
   }
 
@@ -602,10 +602,10 @@ function initDevisWizard() {
       deadline,
       location,
       name,
-      company: company || '—',
+      company: company || 'Non renseigné',
       email,
       phone,
-      message: message || '—',
+      message: message || 'Non renseigné',
       recap_detaille: buildRecap({
         project_type,
         formula,
