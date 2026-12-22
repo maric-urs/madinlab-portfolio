@@ -64,7 +64,7 @@ export const messages: Record<Lang, Record<string, string>> = {
     'work.p3.link': 'Voir le projet',
     'work.p4.cat': '04 Logiciel métier',
     'work.p4.desc':
-      'Prospection locale : trouver les entreprises, préparer le message, suivre les réponses WhatsApp.',
+      'Démarchage auprès des professionnels : trouver les contacts, préparer le message, suivre les réponses. Ajustable selon les besoins.',
     'work.p4.link': 'Voir le projet',
     'orizon.meta.title': 'Orizon · madinlab-agency',
     'orizon.meta.description':
@@ -108,16 +108,16 @@ export const messages: Record<Lang, Record<string, string>> = {
     'orizon.cta.btn': 'Demander un devis',
     'scout.meta.title': 'Madinlab Scout · madinlab-agency',
     'scout.meta.description':
-      'Outil de prospection pour trouver des entreprises en Martinique, préparer le bon message et suivre les réponses WhatsApp. Réalisation Madinlab, disponible sur devis.',
+      'Outil de démarchage auprès des professionnels : trouver les entreprises, préparer le message et suivre les réponses WhatsApp. Ajustable selon les besoins. Réalisation Madinlab, disponible sur devis.',
     'scout.nav.back': '← Réalisations',
     'scout.tag': '[ Projet ]',
     'scout.h1': 'Madinlab Scout',
     'scout.lead':
-      'L’outil qui trouve les entreprises locales, prépare le bon message, et suit les réponses WhatsApp. Pensé pour vendre des sites, sans y passer ses journées.',
-    'scout.badge': 'Logiciel métier · disponible sur devis',
+      'L’outil qui trouve les professionnels, prépare le bon message, et suit les réponses WhatsApp. Il sert au démarchage auprès des commerces, cabinets et artisans, et peut être ajusté selon vos besoins.',
+    'scout.badge': 'Logiciel métier · ajustable selon les besoins · disponible sur devis',
     'scout.context.title': 'À quoi ça sert',
     'scout.context.body':
-      'Madinlab Scout aide à repérer les commerces, cabinets et artisans qui ont besoin d’un site, puis à les contacter proprement. File de prospects priorisée, fiche avec angle de close, message et devis, connexion WhatsApp, envoi unitaire ou groupé cadencé.',
+      'Madinlab Scout sert à faire du démarchage auprès de professionnels : repérer les entreprises locales, préparer un message adapté, puis suivre les réponses. File de prospects priorisée, fiche contact, connexion WhatsApp, envoi unitaire ou groupé cadencé. L’outil peut être ajusté selon le métier, l’offre et la façon de travailler.',
     'scout.stack.title': 'Stack technique',
     'scout.stack.next': 'Next.js · React',
     'scout.stack.ui': 'Tailwind · shadcn',
@@ -129,7 +129,7 @@ export const messages: Record<Lang, Record<string, string>> = {
       'Trouver — recherche automatique sur toute la Martinique (Google Maps et registre des entreprises), métier par métier.',
     'scout.f2':
       'Trier — chaque fiche reçoit un score, une offre, et l’état du site (pas de site, site cassé, Doctolib / Planity).',
-    'scout.f3': 'Écrire — un message personnalisé, avec le lien Madinlab, prêt à partir.',
+    'scout.f3': 'Écrire — un message personnalisé, prêt à partir, adapté à votre offre.',
     'scout.f4': 'Contacter — WhatsApp seulement si le numéro est inscrit. Sinon, appel.',
     'scout.f5':
       'Suivre — les conversations déjà ouvertes passent en contacté, une réponse passe la fiche en « a répondu ». Relance prévue à J+3.',
@@ -148,7 +148,7 @@ export const messages: Record<Lang, Record<string, string>> = {
     'scout.shot5.cap': 'Le devis se prépare depuis la fiche, puis part sur WhatsApp si le numéro est inscrit.',
     'scout.shot6.alt': 'Suivi des prospects qui ont répondu',
     'scout.shot6.cap': 'Le suivi sépare les fiches à contacter, contactées, et celles qui ont répondu.',
-    'scout.cta': 'Disponible sur devis. Installation, adaptation à votre activité, et prise en main.',
+    'scout.cta': 'Disponible sur devis. L’outil peut être ajusté selon vos besoins : installation, adaptation à votre activité, et prise en main.',
     'scout.cta.btn': 'Demander un devis',
     'metier.tag': '[ Métier ]',
     'metier.1.title': 'Site internet',
@@ -377,7 +377,7 @@ export const messages: Record<Lang, Record<string, string>> = {
     'work.p3.link': 'View project',
     'work.p4.cat': '04 Business software',
     'work.p4.desc':
-      'Local prospecting: find businesses, prepare the message, follow WhatsApp replies.',
+      'Outreach to professionals: find contacts, prepare the message, follow replies. Adjustable to your needs.',
     'work.p4.link': 'View project',
     'orizon.meta.title': 'Orizon · madinlab-agency',
     'orizon.meta.description':
@@ -421,16 +421,16 @@ export const messages: Record<Lang, Record<string, string>> = {
     'orizon.cta.btn': 'Get a quote',
     'scout.meta.title': 'Madinlab Scout · madinlab-agency',
     'scout.meta.description':
-      'Prospecting tool to find businesses in Martinique, prepare the right message and follow WhatsApp replies. Built by Madinlab, available on quote.',
+      'Outreach tool for contacting professionals: find businesses, prepare the message and follow WhatsApp replies. Adjustable to your needs. Built by Madinlab, available on quote.',
     'scout.nav.back': '← Work',
     'scout.tag': '[ Project ]',
     'scout.h1': 'Madinlab Scout',
     'scout.lead':
-      'The tool that finds local businesses, prepares the right message, and follows WhatsApp replies. Built to sell websites without spending the whole day on it.',
-    'scout.badge': 'Business software · available on quote',
+      'The tool that finds professionals, prepares the right message, and follows WhatsApp replies. It is used to reach shops, practices and trades, and can be adjusted to your needs.',
+    'scout.badge': 'Business software · adjustable to your needs · available on quote',
     'scout.context.title': 'What it is for',
     'scout.context.body':
-      'Madinlab Scout helps spot shops, practices and trades that need a website, then contact them cleanly. Prioritised prospect queue, record with close angle, message and quote, WhatsApp connection, single or paced bulk send.',
+      'Madinlab Scout is used to reach professionals: find local businesses, prepare a suitable message, then follow replies. Prioritised prospect queue, contact record, WhatsApp connection, single or paced bulk send. The tool can be adjusted to the trade, the offer and the way you work.',
     'scout.stack.title': 'Tech stack',
     'scout.stack.next': 'Next.js · React',
     'scout.stack.ui': 'Tailwind · shadcn',
@@ -442,7 +442,7 @@ export const messages: Record<Lang, Record<string, string>> = {
       'Find — automatic search across Martinique (Google Maps and the business register), trade by trade.',
     'scout.f2':
       'Sort — each record gets a score, an offer, and the site status (no site, broken site, Doctolib / Planity).',
-    'scout.f3': 'Write — a personalised message, with the Madinlab link, ready to send.',
+    'scout.f3': 'Write — a personalised message, ready to send, adapted to your offer.',
     'scout.f4': 'Contact — WhatsApp only if the number is registered. Otherwise, a call.',
     'scout.f5':
       'Follow up — open conversations move to contacted; a reply marks the record as answered. Follow-up planned on day 3.',
@@ -461,7 +461,7 @@ export const messages: Record<Lang, Record<string, string>> = {
     'scout.shot5.cap': 'The quote is prepared from the record, then sent on WhatsApp if the number is registered.',
     'scout.shot6.alt': 'Follow-up of prospects who replied',
     'scout.shot6.cap': 'Follow-up separates records to contact, contacted, and those who replied.',
-    'scout.cta': 'Available on quote. Setup, adaptation to your activity, and handover.',
+    'scout.cta': 'Available on quote. The tool can be adjusted to your needs: setup, adaptation to your activity, and handover.',
     'scout.cta.btn': 'Get a quote',
     'metier.tag': '[ Services ]',
     'metier.1.title': 'Website',
@@ -686,7 +686,7 @@ export const messages: Record<Lang, Record<string, string>> = {
     'work.p3.link': 'Ver el proyecto',
     'work.p4.cat': '04 Software profesional',
     'work.p4.desc':
-      'Prospección local: encontrar empresas, preparar el mensaje, seguir las respuestas de WhatsApp.',
+      'Captación de profesionales: encontrar contactos, preparar el mensaje, seguir las respuestas. Ajustable según las necesidades.',
     'work.p4.link': 'Ver el proyecto',
     'orizon.meta.title': 'Orizon · madinlab-agency',
     'orizon.meta.description':
@@ -730,16 +730,16 @@ export const messages: Record<Lang, Record<string, string>> = {
     'orizon.cta.btn': 'Pedir presupuesto',
     'scout.meta.title': 'Madinlab Scout · madinlab-agency',
     'scout.meta.description':
-      'Herramienta de prospección para encontrar empresas en Martinica, preparar el mensaje y seguir las respuestas de WhatsApp. Realizado por Madinlab, disponible bajo presupuesto.',
+      'Herramienta de captación de profesionales: encontrar empresas, preparar el mensaje y seguir las respuestas de WhatsApp. Ajustable según las necesidades. Realizado por Madinlab, disponible bajo presupuesto.',
     'scout.nav.back': '← Proyectos',
     'scout.tag': '[ Proyecto ]',
     'scout.h1': 'Madinlab Scout',
     'scout.lead':
-      'La herramienta que encuentra empresas locales, prepara el mensaje adecuado y sigue las respuestas de WhatsApp. Pensada para vender sitios sin pasar el día en ello.',
-    'scout.badge': 'Software profesional · disponible bajo presupuesto',
+      'La herramienta que encuentra profesionales, prepara el mensaje adecuado y sigue las respuestas de WhatsApp. Sirve para contactar comercios, consultas y oficios, y puede ajustarse según sus necesidades.',
+    'scout.badge': 'Software profesional · ajustable según las necesidades · disponible bajo presupuesto',
     'scout.context.title': 'Para qué sirve',
     'scout.context.body':
-      'Madinlab Scout ayuda a detectar comercios, consultas y oficios que necesitan un sitio, y a contactarlos con cuidado. Cola de prospectos priorizada, ficha con ángulo de cierre, mensaje y presupuesto, conexión WhatsApp, envío unitario o agrupado cadenciado.',
+      'Madinlab Scout sirve para contactar profesionales: detectar empresas locales, preparar un mensaje adecuado y seguir las respuestas. Cola de prospectos priorizada, ficha de contacto, conexión WhatsApp, envío unitario o agrupado cadenciado. La herramienta puede ajustarse según el oficio, la oferta y la forma de trabajar.',
     'scout.stack.title': 'Stack técnico',
     'scout.stack.next': 'Next.js · React',
     'scout.stack.ui': 'Tailwind · shadcn',
@@ -751,7 +751,7 @@ export const messages: Record<Lang, Record<string, string>> = {
       'Encontrar — búsqueda automática en toda Martinica (Google Maps y registro de empresas), oficio por oficio.',
     'scout.f2':
       'Ordenar — cada ficha recibe una puntuación, una oferta y el estado del sitio (sin sitio, sitio roto, Doctolib / Planity).',
-    'scout.f3': 'Escribir — un mensaje personalizado, con el enlace Madinlab, listo para enviar.',
+    'scout.f3': 'Escribir — un mensaje personalizado, listo para enviar, adaptado a su oferta.',
     'scout.f4': 'Contactar — WhatsApp solo si el número está inscrito. Si no, llamada.',
     'scout.f5':
       'Seguir — las conversaciones ya abiertas pasan a contactado; una respuesta marca la ficha como « ha respondido ». Relance prevista a J+3.',
@@ -770,7 +770,7 @@ export const messages: Record<Lang, Record<string, string>> = {
     'scout.shot5.cap': 'El presupuesto se prepara desde la ficha y sale por WhatsApp si el número está inscrito.',
     'scout.shot6.alt': 'Seguimiento de prospectos que han respondido',
     'scout.shot6.cap': 'El seguimiento separa las fichas por contactar, contactadas y las que han respondido.',
-    'scout.cta': 'Disponible bajo presupuesto. Instalación, adaptación a su actividad y puesta en marcha.',
+    'scout.cta': 'Disponible bajo presupuesto. La herramienta puede ajustarse según sus necesidades: instalación, adaptación a su actividad y puesta en marcha.',
     'scout.cta.btn': 'Pedir presupuesto',
     'metier.tag': '[ Servicios ]',
     'metier.1.title': 'Sitio web',
