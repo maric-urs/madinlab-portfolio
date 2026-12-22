@@ -31,6 +31,10 @@ export function applySeoHead() {
     titleKey = 'orizon.meta.title'
     descKey = 'orizon.meta.description'
     path = '/orizon.html'
+  } else if (page === 'scout') {
+    titleKey = 'scout.meta.title'
+    descKey = 'scout.meta.description'
+    path = '/scout.html'
   } else if (page) {
     return
   }

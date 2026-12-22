@@ -806,13 +806,13 @@ h2 em { font-style: italic; }
 
 .projects {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 2rem;
   margin-top: 2.75rem;
 }
 @media (max-width: 1024px) {
   .projects {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 .project {
@@ -1818,6 +1818,7 @@ h2 em { font-style: italic; }
 }
 .project-show__shot {
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
   margin: 2.5rem 0 0;
@@ -1834,6 +1835,15 @@ h2 em { font-style: italic; }
   max-width: 100%;
   height: auto;
   object-fit: contain;
+}
+.project-show__shot figcaption {
+  width: 100%;
+  margin: 0.85rem 0 0;
+  padding: 0 0.15rem;
+  line-height: 1.5;
+  font-size: 0.88rem;
+  text-align: left;
+  color: color-mix(in srgb, var(--snow) 72%, transparent);
 }
 .project-show__body {
   padding-top: clamp(2rem, 5vw, 3rem);
