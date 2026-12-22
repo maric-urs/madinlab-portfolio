@@ -24,7 +24,7 @@ export const messages: Record<Lang, Record<string, string>> = {
       '<strong>4 formules clés en main</strong> adaptées à vos besoins. Estimation claire tout de suite, devis détaillé sur mesure sous 48 h après un rapide échange.',
     'offres.clientEdit.title': 'Complétez votre site vitrine vous-même',
     'offres.clientEdit.desc':
-      'Nous vous donnons la main pour compléter votre site avec un système simple et novateur : éditez vos textes directement sur le site, page par page, sans code ni back-office compliqué.',
+      'Nous vous donnons la main pour éditer votre contenu avec un système simple et novateur. Le design et le site sont faits sur mesure pour vous — rien de générique.',
     'offres.clientEdit.link': 'Découvrir comment ça marche',
     'rate.vitrine.title': 'Vitrine',
     'rate.vitrine.pitch': 'Votre présence pro sur le web, clé en main.',
@@ -177,7 +177,12 @@ export const messages: Record<Lang, Record<string, string>> = {
     'templatesite.f2': 'Parcourir le site — accueil, services, FAQ, contact : les zones affichées sont modifiables.',
     'templatesite.f3': 'Rédiger sur place — clic sur le texte, mise en forme simple, sauvegarde automatique.',
     'templatesite.f4': 'Vérifier — quitter l’édition, relire comme un visiteur, corriger si besoin.',
+    'templatesite.surmesure.title': 'Sur mesure, pas un modèle figé',
+    'templatesite.surmesure.body':
+      'Les images ci-dessous illustrent le système d’édition du contenu : connexion, modification des textes, enregistrement. Votre site vitrine — pages, design, identité — est conçu sur mesure pour votre activité. Rien n’est générique : seul ce mode d’édition du contenu est partagé.',
     'templatesite.gallery.title': 'En images',
+    'templatesite.gallery.lead':
+      'Captures d’illustration du système d’édition — pas un aperçu du design de votre futur site.',
     'templatesite.shot1.alt': 'Barre d’édition sur le site',
     'templatesite.shot1.cap':
       'En mode édition : barre d’outils, enregistrement et historique pendant que vous rédigez.',
@@ -380,7 +385,7 @@ export const messages: Record<Lang, Record<string, string>> = {
       '<strong>4 turnkey packages</strong> for your needs. Instant estimate, detailed quote within 48 h after a quick chat.',
     'offres.clientEdit.title': 'Complete your showcase site yourself',
     'offres.clientEdit.desc':
-      'We put you in control of finishing your site with a simple, innovative system: edit your copy right on the page, step by step—no code or clunky admin panel.',
+      'We put you in control of editing your content with a simple, innovative system. Design and site are built custom for you—nothing generic.',
     'offres.clientEdit.link': 'See how it works',
     'rate.vitrine.title': 'Starter site',
     'rate.vitrine.pitch': 'Your professional web presence, ready to go.',
@@ -532,7 +537,12 @@ export const messages: Record<Lang, Record<string, string>> = {
     'templatesite.f2': 'Browse the site — home, services, FAQ, contact: visible areas are editable.',
     'templatesite.f3': 'Write in place — click text, simple formatting, automatic save.',
     'templatesite.f4': 'Check — leave edit mode, read as a visitor, adjust if needed.',
+    'templatesite.surmesure.title': 'Custom design, shared editing system',
+    'templatesite.surmesure.body':
+      'The images below illustrate the content editing system: sign-in, copy changes, save. Your showcase site—pages, design, branding—is built custom for your business. Nothing is generic: only this way of editing content is shared.',
     'templatesite.gallery.title': 'In pictures',
+    'templatesite.gallery.lead':
+      'Screenshots illustrate the editing system—not a preview of your future site’s design.',
     'templatesite.shot1.alt': 'Editing toolbar on the site',
     'templatesite.shot1.cap':
       'Edit mode: toolbar, save and history while the client writes.',
@@ -730,7 +740,7 @@ export const messages: Record<Lang, Record<string, string>> = {
       '<strong>4 fórmulas llave en mano</strong> adaptadas a sus necesidades. Estimación clara al instante, presupuesto detallado en 48 h tras un breve intercambio.',
     'offres.clientEdit.title': 'Complete usted su sitio vitrina',
     'offres.clientEdit.desc':
-      'Le damos el control para completar su sitio con un sistema sencillo e innovador: edite sus textos directamente en la página, paso a paso, sin código ni panel complicado.',
+      'Le damos el control para editar su contenido con un sistema sencillo e innovador. El diseño y el sitio se hacen a medida para usted: nada genérico.',
     'offres.clientEdit.link': 'Descubrir cómo funciona',
     'rate.vitrine.title': 'Vitrina',
     'rate.vitrine.pitch': 'Su presencia profesional en la web, lista para usar.',
@@ -883,7 +893,12 @@ export const messages: Record<Lang, Record<string, string>> = {
     'templatesite.f2': 'Recorrer el sitio — inicio, servicios, FAQ, contacto: las zonas visibles son editables.',
     'templatesite.f3': 'Redactar en el sitio — clic en el texto, formato sencillo, guardado automático.',
     'templatesite.f4': 'Comprobar — salir de la edición, leer como visitante, corregir si es necesario.',
+    'templatesite.surmesure.title': 'A medida, no una plantilla fija',
+    'templatesite.surmesure.body':
+      'Las imágenes siguientes ilustran el sistema de edición del contenido: acceso, cambios de texto, guardado. Su sitio vitrina — páginas, diseño, identidad — se diseña a medida para su actividad. Nada es genérico: solo se comparte esta forma de editar el contenido.',
     'templatesite.gallery.title': 'En imágenes',
+    'templatesite.gallery.lead':
+      'Capturas que ilustran el sistema de edición — no una vista previa del diseño de su futuro sitio.',
     'templatesite.shot1.alt': 'Barra de edición en el sitio',
     'templatesite.shot1.cap':
       'En modo edición: barra de herramientas, guardado e historial mientras el cliente redacta.',
