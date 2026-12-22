@@ -35,6 +35,10 @@ export function applySeoHead() {
     titleKey = 'scout.meta.title'
     descKey = 'scout.meta.description'
     path = '/scout.html'
+  } else if (page === 'templatesite') {
+    titleKey = 'templatesite.meta.title'
+    descKey = 'templatesite.meta.description'
+    path = '/template-site.html'
   } else if (page) {
     return
   }

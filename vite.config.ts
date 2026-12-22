@@ -9,6 +9,7 @@ export default defineConfig({
         main: resolve(__dirname, 'index.html'),
         orizon: resolve(__dirname, 'orizon.html'),
         scout: resolve(__dirname, 'scout.html'),
+        templateSite: resolve(__dirname, 'template-site.html'),
         legal: resolve(__dirname, 'mentions-legales.html'),
       },
     },
